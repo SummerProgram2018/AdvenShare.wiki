@@ -154,6 +154,78 @@ Figure 1: Example of process used in trello PICTURRRRE-WATER
 
 
 ## 2.2 Initial Feature List
+1.Diary Representations
+-	Make printable diaries
+-	Export diary as a video
+ 
+2.Information
+-	Low price tickets or current itineraries
+-	Local culture activity reminders
+-	Find food, information
+-	Statistics about tourists, hobbies, destinations
+-	Souvenir ideas
+-	Information about appropriateness of bargaining at specific shops
+-	Finding local guides
+-	Information about local hospitals and emergency information
+
+3.Recommendations
+-	Centralised place to find advice from like-minded people
+-	Statistics high rated accommodation
+-	Shopping malls recommendations (high quality, low price, variety, nice food)
+-	Local interesting places or food recommendations
+-	Local people’s ideas and advice
+-	Recommended recent stations and airports
+-	Suggest trips for generic person based on popular itineraries (recommender system improves based on user’s itineraries, linked people and liked discover itineraries)
+-	Discover feed recommender
+-	Recommend big events (either real time while travelling, or events to plan a holiday around)
+
+4.Diary Creation
+-	Take photo date range
+-	Filter photos
+-	Automatically create personal story
+-	Aggregate location and time date from photos and phone to automatically create diary
+-	Manual entry into diary
+-	Journal templates
+-	Keyword shorthands
+-	Timestamped speech to text got memoirs/reflections
+-	Make a timetable
+-	Prompt for photo input
+
+5.Premium Subscription
+-	Act as a travel agent
+-	Premium subscription allows tourism providers to filter all itineraries based on their product/service
+-	Premium subscription allows local governments to filter itineraries based on their region and provides statistics for planning/sustainability
+-	Tourism providers can pay to create a tour based on a popular itinerary. This will add a link to the itinerary which allows users to book entire itinerary in one click
+-	Tourism providers can pay to bump itineraries that encourage their product/service
+-	Advertise professional photographer services
+-	Give statistics to travel insurance companies
+ 
+6.Connect
+-	Contact other travellers in the same area as you
+-	Allow travellers to share a car for mutual sightseeing
+ 
+7.Safety
+-	Tourist tracker
+-	Location  tracking hidden from all except QR scanned people, location made available after diary is published (for safety/stalking)
+-	Assign an ICE contact, and enable them to ping local police with traveller’s location
+ 
+8.Other
+-	Language translation
+-	Find the nearest mosque, find the Qibla, daily five prayer reminders
+-	Heat map to locate busiest areas in the place you are in (helpful for both travellers and locals)
+-	Cache map for offline use
+-	Can link credit card/wechat to itinerary to stick to budget
+
+In order to best demonstrate the features of our product to investors as quickly as possible, we have developed a set of basic features to achieve within a week. This list of features includes but is not necessarily limited to:
+-	Login and sign up page 
+-	Manual text and photo input to create diary 
+-	Location tracking
+-	About me section and profile
+-	Basic info 
+-	Fundamental planning capacity 
+-	Chat demonstration
+-	Demonstration of Discover Feed 
+-	A server to demonstrate proof of concept for user profile storage
 
 ## 2.3 Initial Planning
 
