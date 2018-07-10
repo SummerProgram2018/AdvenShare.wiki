@@ -81,7 +81,17 @@ Configuration Control | Edward Southall | As with other roles, part of the build
 •User data storage 
 •Retrieval of basic information
 
+4.Task Scheduling: 
+https://trello.com/b/xyeUdv1l/advenshare
+
 ## 1.4 Documentation
+-	Iteration 1.0 Document
+-	Project Inception and Planning Phase Description
+-	Software Design Spec
+-	Software Requirements Spec
+-	Software Requirements Review Summary
+-	Team Principles
+-	User Manual
 
 ## 1.5 Meeting Summaries
 
