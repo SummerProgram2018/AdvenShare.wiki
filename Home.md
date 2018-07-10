@@ -16,7 +16,7 @@ WHERE: Everywhere, including places where there is no network or signal.
 
 WHEN: Whenever they want to use it, they can get a good experience and service.
 
-HOW
+HOW:
 -	Determining the target group.
 -	Understanding the needs of the target group.
 -	 Collecting and collating the main needs of the user.
@@ -43,7 +43,7 @@ Programmer | Connor Cashman | The programmer is responsible for turning the need
 Configuration Control | Edward Southall | As with other roles, part of the build-master's job is to establish practices for others, and part is to administer the version and configuration system. 
 
 ## 1.3 Task Management
-1.Documentation (Complete before COB 10/07/18) 
+1. Documentation (Complete before COB 10/07/18) 
 -	Iteration 1 
 -	Project inception/ planning phase 
 -	Software design specification 
@@ -52,7 +52,7 @@ Configuration Control | Edward Southall | As with other roles, part of the build
 -	Team 
 -	User manual 
 
-2.User Interface (Complete before COB 10/07/18) 
+2. User Interface (Complete before COB 10/07/18) 
 -	Login/ sign up screen 
 -	Icons 
 -	Plan 
@@ -69,7 +69,7 @@ Configuration Control | Edward Southall | As with other roles, part of the build
 -	Status update 
 -	Message 
 
-3.Programming 
+3. Programming 
 -	Manual and automatic creation of diaries
 -	Server data storage 
 -	Client-Server networking for:
@@ -78,7 +78,7 @@ Configuration Control | Edward Southall | As with other roles, part of the build
         -	User data storage 
         -	Retrieval of basic information
 
-4.Task Scheduling: 
+4. Task Scheduling: 
 https://trello.com/b/xyeUdv1l/advenshare
 
 ## 1.4 Documentation
@@ -100,7 +100,7 @@ Date | Description | Evidence
 29/06/18 | Travel Diary idea selection and expansion. | PICTURRRRE-WATER
 
 ## 1.6 Retrospective
-1.Process
+1. Process
 -	Innovation Type
 -	Mind Mapping
 -	Six Thinking Hats
@@ -109,10 +109,10 @@ Date | Description | Evidence
 -	Overview of Team Facilitation
 -	Project Overview
 
-2.Methods
+2. Methods
 -	Brainstorming
 
-3.Tools
+3. Tools
 -	Mind Mapping
 -	Six Thinking Hats
 
@@ -136,14 +136,14 @@ Date | Description | Evidence
 ## 2.1 Process
 We are using a hybrid of waterfall and scrum processes. 
 
-1.Waterfall Process  PICTURRRRE-WATER
+1. Waterfall Process  PICTURRRRE-WATER
 The process used for the project looks similar to the waterfall design 
 Week 1: System engineering, Analysis 
 Week 2: Design, Code
 Week 3: Code, Testing, Maintenance 
 Week 4: Maintenance 
 
-2.SCRUM Process PICTURRRRE-WATER
+2. SCRUM Process PICTURRRRE-WATER
 Product backlog:  “To do list” 
 Sprint planning: occuring during the first half an hour of each session in the morning
 Sprint backlog: “To do today” 
@@ -154,11 +154,11 @@ Figure 1: Example of process used in trello PICTURRRRE-WATER
 
 
 ## 2.2 Initial Feature List
-1.Diary Representations
+1. Diary Representations
 -	Make printable diaries
 -	Export diary as a video
  
-2.Information
+2. Information
 -	Low price tickets or current itineraries
 -	Local culture activity reminders
 -	Find food, information
@@ -168,7 +168,7 @@ Figure 1: Example of process used in trello PICTURRRRE-WATER
 -	Finding local guides
 -	Information about local hospitals and emergency information
 
-3.Recommendations
+3. Recommendations
 -	Centralised place to find advice from like-minded people
 -	Statistics high rated accommodation
 -	Shopping malls recommendations (high quality, low price, variety, nice food)
@@ -179,7 +179,7 @@ Figure 1: Example of process used in trello PICTURRRRE-WATER
 -	Discover feed recommender
 -	Recommend big events (either real time while travelling, or events to plan a holiday around)
 
-4.Diary Creation
+4. Diary Creation
 -	Take photo date range
 -	Filter photos
 -	Automatically create personal story
@@ -191,7 +191,7 @@ Figure 1: Example of process used in trello PICTURRRRE-WATER
 -	Make a timetable
 -	Prompt for photo input
 
-5.Premium Subscription
+5. Premium Subscription
 -	Act as a travel agent
 -	Premium subscription allows tourism providers to filter all itineraries based on their product/service
 -	Premium subscription allows local governments to filter itineraries based on their region and provides statistics for planning/sustainability
@@ -200,16 +200,16 @@ Figure 1: Example of process used in trello PICTURRRRE-WATER
 -	Advertise professional photographer services
 -	Give statistics to travel insurance companies
  
-6.Connect
+6. Connect
 -	Contact other travellers in the same area as you
 -	Allow travellers to share a car for mutual sightseeing
  
-7.Safety
+7. Safety
 -	Tourist tracker
 -	Location  tracking hidden from all except QR scanned people, location made available after diary is published (for safety/stalking)
 -	Assign an ICE contact, and enable them to ping local police with traveller’s location
  
-8.Other
+8. Other
 -	Language translation
 -	Find the nearest mosque, find the Qibla, daily five prayer reminders
 -	Heat map to locate busiest areas in the place you are in (helpful for both travellers and locals)
@@ -228,7 +228,12 @@ In order to best demonstrate the features of our product to investors as quickly
 -	A server to demonstrate proof of concept for user profile storage
 
 ## 2.3 Initial Planning
-
+.|Strengths|Weaknesses
+ |*Unique Functions |Some complex functions cannot be achieved
+ |*Innovativeness |
+ |*Convenient |
+ |*Our team has a clear division of labor |
+---------------------------------------------
 ## 2.4 Risk Management
 
 ### 2.4.1 External Risks
