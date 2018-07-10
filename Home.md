@@ -36,6 +36,14 @@ Welcome to the AdvenShare wiki!
 Role | Allocation | Description
 ---- | ---------- |------------
 Manager| Connor Cashman | Chiefly responsible for the project schedule and project plan and how progress compares to the plan. 
+System Architect | Edward Southall | Understands the overall structure of the software system. Must ensure a modular system and keeps an eye on the bigger picture.
+Requirements Analyst | Hannah Jury | Understanding and communication the system requirements (which define the functional behaviour and qualities). Identifies the stakeholders, eliciting requirements, establishing priorities and documenting progress. 
+Quality Control | Danny | Ensures that quality goals are being met. Produces a good iteration and test plan and ensures it is executed at a high standard. Must establish standard practices and expectations. 
+Technical Documentation | Samuel Eadie | Documentation written for developers and maintainers of a system. Includes formal requirements, design documents, README files and comments in code. Also coordinates work of several people to ensure it is consistent.
+User Documentation | Cindy | Creates documentation for the users of the software system (end users and administration). Documentation may include user manuals, online help, web based documents and FAQs and information. 
+User Interface | Adrian | Usability expert who takes usability into consideration. Responsible for ensuring that usability decisions are not overlooked.
+Programmer | Connor Cashman | The programmer is responsible for turning the need for system capabilities into something a computer with actually run. Responsible for realising, as closely as possible, the requirements and designs developed by the team. This helps ensure that what the programmer produces is what the stakeholders actually want.
+Configuration Control | Edward Southall | As with other roles, part of the build-master's job is to establish practices for others, and part is to administer the version and configuration system. 
 
 ## 1.3 Task Management
 
