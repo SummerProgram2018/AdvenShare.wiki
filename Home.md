@@ -490,36 +490,37 @@ on the outcome of the stage.
 ## 6.1 Software overview
 1. Summary
 A convenient travel software, pay more attention to personal customization. To solve problems that people can't remember everything in travel, everyone can use their travel diary. APP involves common travel information and supports caching, which can solve the problem of network error and signal difference. APP supports chat functions to help users find travellers.
-2. Functions
--	My Diary:Make your own diary, share it or share it with others.
--	
--	
--	
-6.2 Characteristics
-2.1 DIY
-2.2 Sharing Diary
-2.3 Look at any place you're interested in by others diary.
-2.4 Caching function
-2.5 Information sharing
-2.6 Special reminding
+2. Functions PICTURRRRE-WATER
+-	My Diary: Make your own diary, share it or share it with others.
+-	Plan: Make plans, and you can refer to other people's plans to improve your plans.
+Reminding all the days of the day.
+-	Chat: People who have similar hobbies and common routes should form a discussion group and make new friends.
+-	Discover: You can share interesting or beautiful scenes in travel, and show them in video, photos and text. Friends can be commended, commented, or shared.
+-	Me: All information about users can be found here.
+-	Information: Basic information, including weather, transportation, accommodation, etc.
+3. Performance: The APP has good usability and reliability, and ensures the security and confidentiality of information.
+## 6.2 Operating Environment: This software can run on the mobile phone of the Android system.
 
-6.3 Diary production strategy
-3.1 Template recommendation
-3.2 Sticker recommendation
-3.3 Font recommendation
-3.4 Excellent diary sharing
+## 6.3 Usage method
+### 6.3.1 Software Installation
+It can be downloaded through the big Android application market (360 mobile assistant, application treasure, Baidu mobile assistant, millet application market, HUAWEI application market).
+### 6.3.2 Software Operation
+After installing the user, click the desktop icon to enter the APP login page.
+### 6.3.3 User Registration
+When the user first visited, the user registered through the following steps: click on the desktop icon, "register" in the lower right corner of the text box, the registration interface, the input cell phone number, the click get verification code, the input verification code, and the next step.
+### 6.3.4 Quick Login
+-	Wechat Login
+-	SMS Authentication Login
+-	QQ Login
+### 6.3.5 Modify the Login Password
+After login, enter “ME”, click "Settings", enter the setup interface, and click "login password".
+Enter the "modify login password" interface, enter the original password, then enter the new settings password, click "confirm modification".
+### 6.3.6 Change the Bound Cell Phone Number
+After login, enter "ME", click "Settings", enter the setup interface and click "mobile phone number".
+Enter the "change cell phone number" interface, directly click "get the verification code", wait for the cell phone short message verification code, enter the next step, enter the new interface to modify the phone number.
+### 6.3.7 Modifying personal information
+After login, enter" ME", click" Head portrait ".
 
-6.4 Introduction of attention and function of APP
-4.1 How to modify basic information
-4.2 How to add or delete functional modules
-4.3 Using help
 
 
 
-Hi  | Yo
-----|----
-nah | yes
-
-## THIS IS A SMALLER TITLE
-
-### THIS IS EVEN SMALLER
