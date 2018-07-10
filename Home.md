@@ -7,7 +7,7 @@ Welcome to the AdvenShare wiki!
 ## Swag table
 
 Hi  | Yo
-____|____
+----|----
 nah | yes
 
 ## THIS IS A SMALLER TITLE
