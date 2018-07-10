@@ -347,8 +347,7 @@ he goals of the project are documented in other areas. This section details the 
 
 In Scope | Out of Scope
 -------- | ------------
-Loading pages, Icon for chat, Icon for plan , Itinerary plan, About me page , Storage of multiple diaries, Basic info: weather, currency, tours, accommodation -> creating a method for uploading data | Security, Privacy, Options to sign up or log in, Duplex communication, Chatting with other users, Allow travellers to share a car for mutual sightseeing,	Automatically create personal story, Souvenir ideas
-
+Loading pages; Icon for chat; Icon for plan; Itinerary plan; About me page;Storage of multiple diaries; Basic info: weather, currency, tours, accommodation -> creating a method for uploading data | Security, Privacy, Options to sign up or log in, Duplex communication, Chatting with other users, Allow travellers to share a car for mutual sightseeing,	Automatically create personal story, Souvenir ideas
 
 ### 4.1.3 Glossary
 
@@ -363,28 +362,157 @@ Influencer |
 ## 4.2 User Cases
 
 ### 4.2.1 Actor and stakeholder table
+1. Actors 
+-	End users 
+-	User roles 
+-	Persons 
+-	Companies 
+-	Organisations 
+-	Networks
+-	Computer hard for system 
+-	Databases 
+-	Applications 
+
+2. Stakeholders 
+-	End users of system 
+-	Investors 
+-	Suppliers
+-	Customers 
+-	Vendors 
+-	Companies 
+-	Developers 
+
+### 4.2.2 Main use-case Diagram
+
+### 4.2.3 UC1
+Cindy is a traveller who wants to create a diary. Using the app she logs in/registers, uploads photos with text, and the diary is created for her.
+
+### 4.2.4 UC2
+Chris wants to advertise a tour. Chris navigates to the Me tab, and uses the upload tour function in basic information. His tour is verified and then displayed to other users.
 
 ## 4.3 User Scenario
+1. Cindy
+Cindy is a 21 year old backpacker who has just graduated from college and wants to see the world before starting full time work at an engineering firm. She also hasn’t travelled much before, and is setting out on a long around the world trip, and is afraid that by the end she may not remember where she went at the start, as she is quite forgetful. As Cindy is travelling for an extended period of time, there are also parts of her trip when she will be travelling alone, and she is feeling rather apprehensive about this aspect of her trip. Since Cindy has just graduated from college, she hasn’t had much time to research much about each of the places she is planning to travel to, and needs an easy way to access this information on the go.
+
+Cindy is an avid user of social media, and loves to update her friends and family on what she is doing all the time. She also likes to meet new people, especially people from other countries, but often finds it difficult to approach strangers in a hostel setting.
+
+We envision somebody like Cindy, a younger traveller aged 18 - 30,  to be our primary user from the direct consumer end of our product. We can ease Cindy’s pain points by using our primary features:
+
+-	Automated diary creation based on photos and location tracking
+-	A discover feed dedicated to travel posts, so that friends don’t grow weary of extensive travel posts, but can still access her trips when they desire
+-	Our basic info feature will allow travellers to quickly find out the most important information for each city they plan to travel to, such as weather, currency exchange rate, local language and recommended items for the trip.
+-	A chat feature which allows travellers to connect with people they meet along their journey, and also allows people to seek out and meet like minded travellers
+
+Cindy decides that she would like to travel before starting her new job. While finishing her college studies, Cindy daydreams about where she would like to go and what she would like to do by following other travellers on her Discover Feed. Using this feed she is able to see what travellers like to do in each location, and she adds her favourites to her Dream Itinerary to begin planning her trip.
+
+Being a disorganised and busy college student, Cindy doesn’t leave herself much time to pack, and so she doesn’t have much time to research what she is likely to need for her trip. In the Advenshare app, she taps the Basic Info button and adds the cities she plans to travel to. Now she knows what the weather will be like, and what the items are most recommended by other travellers who have been to the same place. She also knows what she can expect the exchange rate to be in relation to her local currency, and what the local language is so that she can study up on the plane.
+
+When Cindy is ready to begin her adventure, she taps the Let’s Travel! button in our app to begin her diary creation. From now on, Cindy’s phone tracks which attractions and locations she visits, and the photos she takes and creates an automated diary for her of her travels. If Cindy is inclined to add additional information, she can record short stories about her day to her diary, but if not then she will have a record of where she has visited and the photos she took.
+
+After a few days, Cindy is ready to meet some friends, so she opens the Chat section of the Advenshare app. Using this feature, Cindy finds travellers who have similar interests to her and arranges to meet them the next day. When they meet up, they add each other to their diaries for that day, so that they will always remember each other and will be able to contact each other again to arrange another trip.
+
+2. Chris
+Chris was an avid traveller in his youth, and in a desperate bid to cling on to some remnant of his glory days, has become a marketing manager for Contiki Europe. His primary role at Contiki is to increase participation numbers in the tours offered by his company. To do this, he needs to create connections, clearly and honestly communicate the services offered by Contiki and most importantly, stay up to date with what is currently popular with younger travellers so that he can best sell the tours. Chris often struggles to find ways to reach his target market and attract more customers to Contiki. By nature, he and Contiki often struggle to retain their customer base. 
+
+We envision that people working in the tourism industry such as Chris to be our backend premium users, to which we can offer services such as:
+
+-	Providing honest feedback on tours from travellers using the Advenshare app so that Chris can know what travellers liked best, and what they would like to change
+-	Allowing Chris to see what young travellers typically do in the locations he provides tours, so that he can keep updating the tours and keep them fresh
+-	Advertising through the app, Chris can pay to boost the travel diaries of people that have enjoyed Contiki, so that other travellers are more likely to see that story in their Discover Feed. 
+-	Check the travel diary of job applicants to see if they are likely to be a good fit for the job.
+
+In an effort to boost participation numbers in his tours, Chris signs Contiki up to Advenshare as a premium user. On the next Contiki tour, Chris recommends that the participants use the Advenshare app to document their travels, and offers a 500 euro bar tab to the person that has the best Advenshare diary at the end of the trip. 
+
+After the trip, Chris then pays Advenshare to boost the diary of the winning traveller, so that other travellers can then see what they did, and get them enthused and excited about coming on Contiki. He can also continue to track the winning travellers to see if they would be a good fit for working at Contiki in the future. Chris also uses the app to find potential influencers who he can pay to come on trips to reach his target market more easily. 
+
+3. Xi Yang Hong
+Xi Yang Hong is a retired man who has worked hard his whole life and has not had the opportunity to travel in his youth, but has decided that he would like to see the world in his retirement. Being a Chinese national, he decides to start with a trip to Beijing to see the Great Wall of China.
 
 ## 4.4 Non-functional Requirements
 
 ### 4.4.1 Environmental Requirements
+There is a growing emphasis world-wide, particularly among youth and travellers on reducing the impact that we as individuals have on the environment. This is an avenue that we believe we could utilise to meet our corporate social responsibility goals. We believe that we can have a positive impact on both the global and local environments by:
+
+-	Giving interested travellers the information they need to know where to go to have minimal environmental impact if they are trying to decide between multiple travel destinations.
+-	Informing travellers of the environmental impact of their travels, and suggesting things they can do to offset this impact, such as paying to offset their carbon emissions, or by planting trees.
+-	Filtering the popularity of sites that are being harmed by excessive visits from tourists, such as Machu Pichu to try to temporarily reduce the number of travellers during periods of peak tourism.
+	
+We can also use our talents to have a positive impact on the local communities by working together with the local governments to:
+
+-	Inform travellers of things that may have a negative effect that they may not realise, such as giving money to begging children
+-	Working together with local governments to achieve their tourism goals
+-	Inform the traveller of things they can do to ensure that all of their consumerism is ethical. For example, making sure they are not buying souvenirs from businesses that exploit child labour.
 
 ### 4.4.2 Hardware Requirements
+In order to run our application, the user needs to ensure they have an Android phone, running android 6.0 or higher with enough memory to install the application. On our side, we also need to ensure that we have a constant IP address and a fixed server infrastructure for full scale development and roll out.
 
 ## 4.5 User Interface Prototype
-
+1. Logo PICTURRRRE-WATER
+2. Icons PICTURRRRE-WATER
+3. Design for pages (pop up, login/sign up /basic home, my info) PICTURRRRE-WATER
+4. Design for Chat option (Chats, calls, status, discover page)  PICTURRRRE-WATER
 # 5.0 Team
 
 ## 5.1 Team Members & Roles
+-	Adrian: UI
+-	Cindy: Documentation
+-	Connor: Basic Information
+-	Danny: Routing 
+-	Edward: Diary builder
+-	Hannah: Documentation
+-	Samuel: Networking
 
 ## 5.2 Client
+Teachers: Give us some advice and help us 
+Other groups: Look at our creativity and provide their ideas and needs.
+Users: Consumers, tourism providers, influencers, travel insurance companies
 
 ## 5.3 Team Values
+-	Common goals: Our goal is to enable tourists to have a better sense of travel, to better remember every trip and to have a unique travel experience. The common goal enables our team to better link together.
+-	Common values: Shared values enable us to be more confident and cooperate better.
+-	Autonomy: Everyone has their own field of expertise. We do our job in areas where we are good at it, which makes our work more efficient.
+-	Efficiency: After we have completed their respective work, we will discuss, modify the deficiencies and increase the content.
+-	Thinking: In the process of project development, we constantly reflect on the shortcomings and improvement methods, so that the project can be carried out better.
+-	Collaboration: Benefit by mutual discussion.
+-	Communication: Continuous communication in the project to improve efficiency.
+-	Encouragement: Group members encourage each other in the project.
 
 ## 5.4 Team Communication
+1. Github: First, you can share files so that members can download them by themselves. Second, you
+can upload the results of the stage. Finally, we can find what we need to accomplish.
+2. Trello: First of all, make all plans that need to be completed, to individuals in detail. Second, work
+out the content that needs to be done every day, upload what is being done and upload
+the completed content. Finally, everyone can see everyone's progress and make comments
+on the outcome of the stage.
+3. E-mail: Mail can share documents and share large files.
 
 # 6.0 User Manual
+## 6.1 Software overview
+1. Summary
+A convenient travel software, pay more attention to personal customization. To solve problems that people can't remember everything in travel, everyone can use their travel diary. APP involves common travel information and supports caching, which can solve the problem of network error and signal difference. APP supports chat functions to help users find travellers.
+2. Functions
+-	My Diary:Make your own diary, share it or share it with others.
+-	
+-	
+-	
+6.2 Characteristics
+2.1 DIY
+2.2 Sharing Diary
+2.3 Look at any place you're interested in by others diary.
+2.4 Caching function
+2.5 Information sharing
+2.6 Special reminding
+
+6.3 Diary production strategy
+3.1 Template recommendation
+3.2 Sticker recommendation
+3.3 Font recommendation
+3.4 Excellent diary sharing
+
+6.4 Introduction of attention and function of APP
+4.1 How to modify basic information
+4.2 How to add or delete functional modules
+4.3 Using help
 
 
 
