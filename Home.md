@@ -306,32 +306,66 @@ b)	Black box testing - testing of the app by a non-developing team member, to en
 # 3.0 Software Design Spec
 
 ## 3.1 Introduction Document Goals
+This document will clearly outline and detail the software design for the AdvenShare app to facilitate its effective, efficient and timely implementation and execution. 
 
 ## 3.2 Main product Features and Capabilities
+The core functionality to be completed in the first iteration consists of: 
+-	User profiles
+-	Automatic diary generation and manual entry
+-	Basic information of current location (accommodation, weather, exchange rate and tours)
+-	Social networking: chat functionality between users
+-	Discover feed: travel diaries from other users
 
 ## 3.3 UML Modelling
 
 ### 3.3.1 Deployment Diagrams
-
+The deployment for AdvenShare is outlined below. PICTURRRRE-WATER
+However, as a proof of concept for iteration 1, the deployment is modified accordingly. PICTURRRRE-WATER
 ### 3.3.2 CRC Cards & Class Diagrams
-
+HARD TABLES
 ### 3.3.3 Behavior: Sequence and/or State Diagrams
-
-### 3.3.4 Persistence
+A typical use sequence for AdvenShare is outlined below. PICTURRRRE-WATER
+### 3.3.4 Persistence PICTURRRRE-WATER
 
 ### 3.3.5 Security
+In the first iteration, security is not a primary concern. In the second iteration, where users can view other profiles, a privacy setting for profiles will be made available and passwords won’t be stored in plain text.
 
-### 3.3.6 Wireframes
-
+### 3.3.6 Wire Frames
+PICTURRRRE-WATER
 # 4.0 Software Requirements Spec
 
 ## 4.1 Introduction
+This part of the document will be used to guide the development of the application. By effectively expressing the goals of what we wish to achieve for the initial prototype of our app, we can ensure that our software development is well guided and that all of work is tapered towards achieving our goals. This will provide us with the best chance of impressing our investors early.
 
 ### 4.1.1 Goals
+he goals of the project are documented in other areas. This section details the goals of this SRS which are:
+-	To establish required elements of the software
+-	To highlight software aspects that will not be considered in the first iteration
+-	To give detailed analysis of intended users and use cases
 
 ### 4.1.2 Scope
 
-### 4.1.3 Overview
+In Scope | Out of Scope
+-------- | ------------
+-	Loading pages -	Icon for chat-	Icon for plan -	Itinerary plan -	About me page -	Storage of multiple diaries -	Basic info: weather, currency, tours, accommodation -> creating a method for uploading data | -	Security 
+-	Privacy 
+-	Options to sign up or log in 
+-	Duplex communication 
+-	Chatting with other users 
+-	Allow travellers to share a car for mutual sightseeing
+-	Automatically create personal story
+-	Souvenir ideas
+
+
+### 4.1.3 Glossary
+
+Key Term | Description
+-------- | -----------
+APP | 
+Moss | 
+Contiki | 
+Influencer | 
+### 4.1.4 Overview
 
 ## 4.2 User Cases
 
