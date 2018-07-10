@@ -136,7 +136,22 @@ Date | Description | Evidence
 ## 2.1 Process
 We are using a hybrid of waterfall and scrum processes. 
 
-Waterfall Process  PICTURRRRE-WATER
+1.Waterfall Process  PICTURRRRE-WATER
+The process used for the project looks similar to the waterfall design 
+Week 1: System engineering, Analysis 
+Week 2: Design, Code
+Week 3: Code, Testing, Maintenance 
+Week 4: Maintenance 
+
+2.SCRUM Process PICTURRRRE-WATER
+Product backlog:  “To do list” 
+Sprint planning: occuring during the first half an hour of each session in the morning
+Sprint backlog: “To do today” 
+Daily scrum: “Doing” 
+Sprint review and retrospective: “Done” -> discuss at the end of each work day 
+
+Figure 1: Example of process used in trello PICTURRRRE-WATER
+
 
 ## 2.2 Initial Feature List
 
