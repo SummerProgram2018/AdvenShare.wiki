@@ -236,11 +236,13 @@ In order to best demonstrate the features of our product to investors as quickly
 ---------------------------------------------
 ## 2.4 Risk Management
 1. Table 2.4.1 External Risks and Description
+
 Risk | Description
 ---- | -----------
 Economic | When the economy is depressed, fewer people will go out to travel, and fewer people will use travel software. When the economy is developed, people who travel will increase, and people who use travel software will increase correspondingly.
 Competitors | Although there is no software like us at present, there has been a lot of competitive pressure in the tourism industry. Now many of the functions of the travel software are already very mature, such as the software such as  The Same Journey, The Way Cattle and so on.
 2. Table 2.4.2 Internal Risks and Description 
+
 Risk | Description
 ---- | -----------
 Technology | There are some difficulties in the implementation of some of the functions.
