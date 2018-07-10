@@ -6,13 +6,13 @@ Welcome to the AdvenShare wiki!
 WHAT: Design a travel software that can be designed and completed to meet different needs of different people, so that travelers can remember the purpose of each trip.
 
 WHO: All the people who want to travel.
--	First, determine the characteristics of different travel groups. Secondly, it is determined that 18-30 years old young people are the mainstream group. Then, through the analysis of the characteristics of the mainstream group, the software function design is carried out.
+	First, determine the characteristics of different travel groups. Secondly, it is determined that 18-30 years old young people are the mainstream group. Then, through the analysis of the characteristics of the mainstream group, the software function design is carried out.
 
 WHY: Better travel experience and complete travel memory.
--	First of all, there is a certain degree of blindness in the current travel. People are leaving without a careful strategy, which makes travel experience greatly reduced. Second, travel is timeliness, and many of the things in the journey may be forgotten at the end of the trip, but perhaps the forgotten things may be good memories. Then, people's quality of life continues to improve, and the prices of all kinds of transportation are also declining. People are in urgent need of higher quality travel experience. So, our ideas came into being.
+	First of all, there is a certain degree of blindness in the current travel. People are leaving without a careful strategy, which makes travel experience greatly reduced. Second, travel is timeliness, and many of the things in the journey may be forgotten at the end of the trip, but perhaps the forgotten things may be good memories. Then, people's quality of life continues to improve, and the prices of all kinds of transportation are also declining. People are in urgent need of higher quality travel experience. So, our ideas came into being.
 
 WHERE: Everywhere, including places where there is no network or signal.
--	People often want to view their own attacks and cached maps anywhere, but so far, many software needs to connect with their orders, information, etc., and do not support the caching function, but our software will avoid the emergence and occurrence of this problem to the maximum extent.
+	People often want to view their own attacks and cached maps anywhere, but so far, many software needs to connect with their orders, information, etc., and do not support the caching function, but our software will avoid the emergence and occurrence of this problem to the maximum extent.
 
 WHEN: Whenever they want to use it, they can get a good experience and service.
 
@@ -70,13 +70,13 @@ Configuration Control | Edward Southall | As with other roles, part of the build
 -	Message 
 
 3.Programming 
-•	Manual and automatic creation of diaries
-•	Server data storage 
-•	Client-Server networking for:
-        •	Chat functionality
-        •	Discover feed data retrieval 
-        •	User data storage 
-        •	Retrieval of basic information
+-	Manual and automatic creation of diaries
+-	Server data storage 
+-	Client-Server networking for:
+        -	Chat functionality
+        -	Discover feed data retrieval 
+        -	User data storage 
+        -	Retrieval of basic information
 
 4.Task Scheduling: 
 https://trello.com/b/xyeUdv1l/advenshare
