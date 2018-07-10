@@ -1,6 +1,6 @@
 Welcome to the AdvenShare wiki!
 
-# 1. Iteration
+# 1.0 Iteration
 
 ## 1.1 Iteration Goals
 
@@ -17,6 +17,14 @@ Welcome to the AdvenShare wiki!
 ## 1.7 Process methods and tools
 
 ## 1.8 Next iteration planning
+
+# 2.0 Project Inception and Planning Phase
+
+## 2.1 Process
+
+## 2.2 Initial Feature List
+
+## 2.3 Initial Planning
 
 Hi  | Yo
 ----|----
