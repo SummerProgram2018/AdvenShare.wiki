@@ -253,19 +253,54 @@ Operational and strategic | -	Lack of team management experience.-	There is no g
 Legal | **Compliance:** Businesses that get on the wrong side of government regulations can face fines and even prosecution. To avoid this problem, companies should ensure that they comply with all the regulations that affect their business, including business licenses, employment laws, corporate governance, and tax compliance. Depending on your chosen industry and jurisdiction, compulsory insurance might be required for certain aspects of your business. **Errors and Omissions:** Businesses run the risk of loss and legal liabilities resulting from inadequate or failed internal processes, fraud, human error in processing transactions, etc. These risks can be minimized by establishing standardized operating procedures and adding control steps at appropriate points in the process workflow. Furthermore, businesses should obtain a professional liability insurance that protects companies and individuals against claims made by clients for inadequate work or negligent actions. **Intellectual Property:** To discourage competitors from stealing your innovation, consider investing in copyrights, trademarks and patents. Very small businesses should assess whether the costs of potential litigation (including opportunity costs) justify the expense of IP protection. **Work Safety:** To protect your employees and avoid falling foul of Health and Safety legislation, entrepreneurs should formulate contingency plans for emergencies such as fires and explosions.
 Financial | -	Customers can refuse to pay your invoices (credit risk).-	The cost of your raw materials or suppliers could rise suddenly.-	Customers may switch to a competing product and not buy your product or service any more.-	A strengthening local currency can reduce the net profits from your foreign customers, or a weak currency can increase the cost of running your foreign operations (exchange rate risk).-	A spike in interest rates could raise the cost of your working capital (interest rate risk).-	A plunge in the value of stocks or real estate you pledged as collateral could cause your bank to cut your credit lines (asset price risk).-	A slowing economy could reduce the demand for your firm’s product or service.
 
-##2.5 Development
+## 2.5 Development
 
 ### 2.5.1 Tools
+In order to produce a product of the highest quality, we will be exploiting multiple sets of tools. These can be categorised into organisational tools and technical tools:
+
+1.Organisational tools
+-	Mind Mapping - we have used and will continue to use a variety of different mind mapping techniques for planning our work
+-	Trello  - we are using the free online organisational software Trello to assign tasks to be completed by each member each day. This way we can ensure that people are not working on the same tasks, and we can hold each other accountable for the quality and quantity of work that we produce.
+-	Github - in order to facilitate the sharing of both technical and non-technical files between team members, we have created a Github account to store our work in.
+
+2.Technical Tools
+-	Android Studio - Used to write some android code that we can later combine with react native to program the mobile device. 
+-	Android Phone Emulator  - Used to make it easier for the developing team to test their code without needing to flash the mobile device to frequently test the code.
+-	React native  - the primary programming language used to write the app’s code
+-	React Navigation - Used for routing between screens
+-	Moss - an external server provided by UQ including additional IP addresses used to write and test the server-client code.
 
 ### 2.5.2 Deployment
+-	The app will be deployed to phones by USB directly in the development phase.
+-	Android App store will be used to distribute the app long term.
+-	Server is initially set up from a laptop
 
 ### 2.5.3 Version control
-
+As previously explained, all version control technical documents will be implemented using the created Github repository. Version control of non-technical documents will be used via a combination of Google Docs and Github.
 ### 2.5.4 Coding Convention
+In order to ensure that our code is modular and can be easily built upon by others, we intend to use the conventional google style guide for our programming. Since we intend to program in React Native, this gives us the ability to combine JavaScript and Android programming languages. The full style guide we intend to follow can be found at https://google.github.io/styleguide/jsguide.html , however a summary is provided below:
+
+●	Classes: Upper Camel Case 
+●	Everything else: Lower Camel Case 
+●	Indentation: 4 spaces = 1 indent
+●	Line width:  maximum 80 characters per column
 
 ### 2.5.5 Initial architecture
+For the initial demonstration of implementation the architecture will consist of 5 basic states. These are:
+
+1.	Discover Feed
+2.	Plan
+3.	My Diary
+4.	Chat
+5.	Me
+
+The big picture state architecture is fairly simple, as each state is entered upon button push, and there is no restriction between the entering and exiting of each state. A state diagram is shown below: PICTURRRRE-WATER
 
 ### 2.5.6 Testing strategy
+We intend to implement a two pronged testing strategy to ensure that our product is of high quality. This includes: 
+
+a)	Developer testing - developers are required to test the code that they have written to ensure that each function meets the specification given
+b)	Black box testing - testing of the app by a non-developing team member, to ensure that the app is intuitive and easy to use and functions as expected. This will then be fed back to the developing team for further bug fixes.
 
 # 3.0 Software Design Spec
 
