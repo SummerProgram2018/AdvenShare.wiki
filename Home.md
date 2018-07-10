@@ -43,7 +43,7 @@ Programmer | Connor Cashman | The programmer is responsible for turning the need
 Configuration Control | Edward Southall | As with other roles, part of the build-master's job is to establish practices for others, and part is to administer the version and configuration system. 
 
 ## 1.3 Task Management
-1.Documentation (Complete before COB 06/07/18) 
+1.Documentation (Complete before COB 10/07/18) 
 -	Iteration 1 
 -	Project inception/ planning phase 
 -	Software design specification 
@@ -52,7 +52,7 @@ Configuration Control | Edward Southall | As with other roles, part of the build
 -	Team 
 -	User manual 
 
-2.User Interface (Complete before COB 06/07/18) 
+2.User Interface (Complete before COB 10/07/18) 
 -	Login/ sign up screen 
 -	Icons 
 -	Plan 
@@ -73,10 +73,10 @@ Configuration Control | Edward Southall | As with other roles, part of the build
 •	Manual and automatic creation of diaries
 •	Server data storage 
 •	Client-Server networking for:
-•	Chat functionality
-•	Discover feed data retrieval 
-•	User data storage 
-•	Retrieval of basic information
+        •	Chat functionality
+        •	Discover feed data retrieval 
+        •	User data storage 
+        •	Retrieval of basic information
 
 4.Task Scheduling: 
 https://trello.com/b/xyeUdv1l/advenshare
