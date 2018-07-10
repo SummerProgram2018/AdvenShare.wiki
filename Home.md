@@ -3,19 +3,19 @@ Welcome to the AdvenShare wiki!
 # 1.0 Iteration
 
 ## 1.1 Iteration Goals
-1.WHAT: Design a travel software that can be designed and completed to meet different needs of different people, so that travelers can remember the purpose of each trip.
-2.WHO: All the people who want to travel.
+*WHAT: Design a travel software that can be designed and completed to meet different needs of different people, so that travelers can remember the purpose of each trip.
+*WHO: All the people who want to travel.
 -First, determine the characteristics of different travel groups. 
 -Secondly, it is determined that 18-30 years old young people are the mainstream group. 
 -Then, through the analysis of the characteristics of the mainstream group, the software function design is carried out.
-3.WHY: Better travel experience and complete travel memory.
+*WHY: Better travel experience and complete travel memory.
 -First of all, there is a certain degree of blindness in the current travel. People are leaving without a careful strategy, which makes travel experience greatly reduced. 
 -Second, travel is timeliness, and many of the things in the journey may be forgotten at the end of the trip, but perhaps the forgotten things may be good memories. 
 -Then, people's quality of life continues to improve, and the prices of all kinds of transportation are also declining. People are in urgent need of higher quality travel experience. So, our ideas came into being.
-4.WHERE: Everywhere, including places where there is no network or signal.
+*WHERE: Everywhere, including places where there is no network or signal.
 -People often want to view their own attacks and cached maps anywhere, but so far, many software needs to connect with their orders, information, etc., and do not support the caching function, but our software will avoid the emergence and occurrence of this problem to the maximum extent.
-5.WHEN: Whenever they want to use it, they can get a good experience and service.
-6.HOW
+*WHEN: Whenever they want to use it, they can get a good experience and service.
+*HOW
 -Determining the target group.
 -Understanding the needs of the target group.
 -Collecting and collating the main needs of the user.
