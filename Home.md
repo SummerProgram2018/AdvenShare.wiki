@@ -101,20 +101,37 @@ https://trello.com/b/xyeUdv1l/advenshare
 -	Design Thinking
 -	Overview of Team Facilitation
 -	Project Overview
+
 2.Methods
 -	Brainstorming
+
 3.Tools
 -	Mind Mapping
 -	Six Thinking Hats
 
 ## 1.7 Process methods and tools
+-	MIERUKA: Task Board (Using Trello)
+-	Daily Scrum / Standup Meeting
+-	Github Collaborative Development
+-	Google Docs shared documentation
 
 ## 1.8 Next iteration planning
+-	UI
+-	Basic Information
+-	Diary Builder
+-	Net working
+-	Gen
+-	Testing
+-	Research
 
 # 2.0 Project Inception and Planning Phase
 
 ## 2.1 Process
+We are using a hybrid of waterfall and scrum processes. 
 
+Waterfall Process
+
+![](waterfall process)
 ## 2.2 Initial Feature List
 
 ## 2.3 Initial Planning
