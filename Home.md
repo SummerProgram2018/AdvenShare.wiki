@@ -1,4 +1,4 @@
-Welcome to the AdvenShare wiki!
+``Welcome to the AdvenShare wiki!
 
 # 1.0 Iteration
 
@@ -347,7 +347,7 @@ he goals of the project are documented in other areas. This section details the 
 
 In Scope | Out of Scope
 -------- | ------------
--	Loading pages -	Icon for chat-	Icon for plan -	Itinerary plan -	About me page -	Storage of multiple diaries -	Basic info: weather, currency, tours, accommodation -> creating a method for uploading data | -	Security -	Privacy -	Options to sign up or log in -	Duplex communication -	Chatting with other users -	Allow travellers to share a car for mutual sightseeing-	Automatically create personal story-	Souvenir ideas
+Loading pages, Icon for chat, Icon for plan , Itinerary plan, About me page , Storage of multiple diaries, Basic info: weather, currency, tours, accommodation -> creating a method for uploading data | Security, Privacy, Options to sign up or log in, Duplex communication, Chatting with other users, Allow travellers to share a car for mutual sightseeing,	Automatically create personal story, Souvenir ideas
 
 
 ### 4.1.3 Glossary
