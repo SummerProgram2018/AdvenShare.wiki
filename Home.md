@@ -258,12 +258,12 @@ Financial | -	Customers can refuse to pay your invoices (credit risk).-	The cost
 ### 2.5.1 Tools
 In order to produce a product of the highest quality, we will be exploiting multiple sets of tools. These can be categorised into organisational tools and technical tools:
 
-1.Organisational tools
+1. Organisational tools
 -	Mind Mapping - we have used and will continue to use a variety of different mind mapping techniques for planning our work
 -	Trello  - we are using the free online organisational software Trello to assign tasks to be completed by each member each day. This way we can ensure that people are not working on the same tasks, and we can hold each other accountable for the quality and quantity of work that we produce.
 -	Github - in order to facilitate the sharing of both technical and non-technical files between team members, we have created a Github account to store our work in.
 
-2.Technical Tools
+2. Technical Tools
 -	Android Studio - Used to write some android code that we can later combine with react native to program the mobile device. 
 -	Android Phone Emulator  - Used to make it easier for the developing team to test their code without needing to flash the mobile device to frequently test the code.
 -	React native  - the primary programming language used to write the app’s code
@@ -280,10 +280,10 @@ As previously explained, all version control technical documents will be impleme
 ### 2.5.4 Coding Convention
 In order to ensure that our code is modular and can be easily built upon by others, we intend to use the conventional google style guide for our programming. Since we intend to program in React Native, this gives us the ability to combine JavaScript and Android programming languages. The full style guide we intend to follow can be found at https://google.github.io/styleguide/jsguide.html , however a summary is provided below:
 
-●	Classes: Upper Camel Case 
-●	Everything else: Lower Camel Case 
-●	Indentation: 4 spaces = 1 indent
-●	Line width:  maximum 80 characters per column
+-	Classes: Upper Camel Case 
+-	Everything else: Lower Camel Case 
+-	Indentation: 4 spaces = 1 indent
+-	Line width:  maximum 80 characters per column
 
 ### 2.5.5 Initial architecture
 For the initial demonstration of implementation the architecture will consist of 5 basic states. These are:
@@ -300,6 +300,7 @@ The big picture state architecture is fairly simple, as each state is entered up
 We intend to implement a two pronged testing strategy to ensure that our product is of high quality. This includes: 
 
 a)	Developer testing - developers are required to test the code that they have written to ensure that each function meets the specification given
+
 b)	Black box testing - testing of the app by a non-developing team member, to ensure that the app is intuitive and easy to use and functions as expected. This will then be fed back to the developing team for further bug fixes.
 
 # 3.0 Software Design Spec
