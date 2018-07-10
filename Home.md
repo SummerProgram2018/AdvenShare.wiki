@@ -91,6 +91,13 @@ https://trello.com/b/xyeUdv1l/advenshare
 -	User Manual
 
 ## 1.5 Meeting Summaries
+Date | Description | Evidence
+---- | ---------- |------------
+26/06/18 | Team member description and ice breaking | PICTURRRRE-WATER
+26/06/18 | Team formulation and name creation (Wolf pack: stay hungry) | PICTURRRRE-WATER
+27/06/18 | Industry Selection (tourism) and breakdown | PICTURRRRE-WATER
+29/06/18 | Idea selection using the 6 thinking hats strategy (The lucky ones, high quality photo app, travel diary).| PICTURRRRE-WATER
+29/06/18 | Travel Diary idea selection and expansion. | PICTURRRRE-WATER
 
 ## 1.6 Retrospective
 1.Process
@@ -129,9 +136,8 @@ https://trello.com/b/xyeUdv1l/advenshare
 ## 2.1 Process
 We are using a hybrid of waterfall and scrum processes. 
 
-Waterfall Process
+Waterfall Process  PICTURRRRE-WATER
 
-![](waterfall process)
 ## 2.2 Initial Feature List
 
 ## 2.3 Initial Planning
