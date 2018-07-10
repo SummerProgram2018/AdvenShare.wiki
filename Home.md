@@ -33,6 +33,9 @@ Welcome to the AdvenShare wiki!
 -Looking for people to experience software experience, ask for feelings and opinions, and improve them.
 
 ## 1.2 Team Roles
+Role | Allocation | Description
+---- | ---------- |------------
+Manager| Connor Cashman | Chiefly responsible for the project schedule and project plan and how progress compares to the plan. 
 
 ## 1.3 Task Management
 
