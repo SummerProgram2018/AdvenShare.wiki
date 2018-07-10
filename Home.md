@@ -3,34 +3,31 @@ Welcome to the AdvenShare wiki!
 # 1.0 Iteration
 
 ## 1.1 Iteration Goals
-*WHAT: Design a travel software that can be designed and completed to meet different needs of different people, so that travelers can remember the purpose of each trip.
+WHAT: Design a travel software that can be designed and completed to meet different needs of different people, so that travelers can remember the purpose of each trip.
 
-*WHO: All the people who want to travel.
--First, determine the characteristics of different travel groups. 
--Secondly, it is determined that 18-30 years old young people are the mainstream group. 
--Then, through the analysis of the characteristics of the mainstream group, the software function design is carried out.
+WHO: All the people who want to travel.
+-	First, determine the characteristics of different travel groups. Secondly, it is determined that 18-30 years old young people are the mainstream group. Then, through the analysis of the characteristics of the mainstream group, the software function design is carried out.
 
-*WHY: Better travel experience and complete travel memory.
--First of all, there is a certain degree of blindness in the current travel. People are leaving without a careful strategy, which makes travel experience greatly reduced. 
--Second, travel is timeliness, and many of the things in the journey may be forgotten at the end of the trip, but perhaps the forgotten things may be good memories. 
--Then, people's quality of life continues to improve, and the prices of all kinds of transportation are also declining. People are in urgent need of higher quality travel experience. So, our ideas came into being.
+WHY: Better travel experience and complete travel memory.
+-	First of all, there is a certain degree of blindness in the current travel. People are leaving without a careful strategy, which makes travel experience greatly reduced. Second, travel is timeliness, and many of the things in the journey may be forgotten at the end of the trip, but perhaps the forgotten things may be good memories. Then, people's quality of life continues to improve, and the prices of all kinds of transportation are also declining. People are in urgent need of higher quality travel experience. So, our ideas came into being.
 
-*WHERE: Everywhere, including places where there is no network or signal.
--People often want to view their own attacks and cached maps anywhere, but so far, many software needs to connect with their orders, information, etc., and do not support the caching function, but our software will avoid the emergence and occurrence of this problem to the maximum extent.
+WHERE: Everywhere, including places where there is no network or signal.
+-	People often want to view their own attacks and cached maps anywhere, but so far, many software needs to connect with their orders, information, etc., and do not support the caching function, but our software will avoid the emergence and occurrence of this problem to the maximum extent.
 
-*WHEN: Whenever they want to use it, they can get a good experience and service.
+WHEN: Whenever they want to use it, they can get a good experience and service.
 
-*HOW
--Determining the target group.
--Understanding the needs of the target group.
--Collecting and collating the main needs of the user.
--Identifying what we can do to meet the needs of users.
--Designing the functional modules of APP.
--The drawing of module function diagram after determination.
--Software development.
--Constantly analyzing problems and solving problems at design stage.
--Testing after software development is completed.
--Looking for people to experience software experience, ask for feelings and opinions, and improve them.
+HOW
+-	Determining the target group.
+-	Understanding the needs of the target group.
+-	 Collecting and collating the main needs of the user.
+-	Identifying what we can do to meet the needs of users.
+-	Designing the functional modules of APP.
+-	The drawing of module function diagram after determination.
+-	Software development.
+-	Constantly analyzing problems and solving problems at design stage.
+-	Testing after software development is completed.
+-	Looking for people to experience software experience, ask for feelings and opinions, and improve them.
+
 
 ## 1.2 Team Roles
 Role | Allocation | Description
@@ -46,40 +43,40 @@ Programmer | Connor Cashman | The programmer is responsible for turning the need
 Configuration Control | Edward Southall | As with other roles, part of the build-master's job is to establish practices for others, and part is to administer the version and configuration system. 
 
 ## 1.3 Task Management
-1.Documentation (Complete before COB 10/07/18) 
--Iteration 1 
--Project inception/ planning phase 
--Software design specification 
--Software requirements specification 
--SRS review summary 
--Team 
--User manual 
+1.Documentation (Complete before COB 06/07/18) 
+-	Iteration 1 
+-	Project inception/ planning phase 
+-	Software design specification 
+-	Software requirements specification 
+-	SRS review summary 
+-	Team 
+-	User manual 
 
 2.User Interface (Complete before COB 06/07/18) 
--Login/ sign up screen 
--Icons 
--Plan 
--info 
--My diary 
--Discover 
--Chat 
--My profile screen
--My diary screen 
--info screen 
--Discover screen 
--Chat screen 
--Calls 
--Status update 
--Message 
+-	Login/ sign up screen 
+-	Icons 
+-	Plan 
+-	info 
+-	My diary 
+-	Discover 
+-	Chat 
+-	My profile screen
+-	My diary screen 
+-	info screen 
+-	Discover screen 
+-	Chat screen 
+-	Calls 
+-	Status update 
+-	Message 
 
 3.Programming 
-•Manual and automatic creation of diaries
-•Server data storage 
-•Client-Server networking for:
-•Chat functionality
-•Discover feed data retrieval 
-•User data storage 
-•Retrieval of basic information
+•	Manual and automatic creation of diaries
+•	Server data storage 
+•	Client-Server networking for:
+•	Chat functionality
+•	Discover feed data retrieval 
+•	User data storage 
+•	Retrieval of basic information
 
 4.Task Scheduling: 
 https://trello.com/b/xyeUdv1l/advenshare
