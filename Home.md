@@ -235,13 +235,16 @@ In order to best demonstrate the features of our product to investors as quickly
  |*Our team has a clear division of labor |
 ---------------------------------------------
 ## 2.4 Risk Management
-1. Table 2.4.1 External Risks and Description
+
+### 2.4.1 External Risks
+Table 2.4.1 External Risks and Description
 
 Risk | Description
 ---- | -----------
 Economic | When the economy is depressed, fewer people will go out to travel, and fewer people will use travel software. When the economy is developed, people who travel will increase, and people who use travel software will increase correspondingly.
 Competitors | Although there is no software like us at present, there has been a lot of competitive pressure in the tourism industry. Now many of the functions of the travel software are already very mature, such as the software such as  The Same Journey, The Way Cattle and so on.
-2. Table 2.4.2 Internal Risks and Description 
+### 2.4.2 Internal Risks
+Table 2.4.2 Internal Risks and Description 
 
 Risk | Description
 ---- | -----------
@@ -250,12 +253,7 @@ Operational and strategic | -	Lack of team management experience.-	There is no g
 Legal | **Compliance:** Businesses that get on the wrong side of government regulations can face fines and even prosecution. To avoid this problem, companies should ensure that they comply with all the regulations that affect their business, including business licenses, employment laws, corporate governance, and tax compliance. Depending on your chosen industry and jurisdiction, compulsory insurance might be required for certain aspects of your business. **Errors and Omissions:** Businesses run the risk of loss and legal liabilities resulting from inadequate or failed internal processes, fraud, human error in processing transactions, etc. These risks can be minimized by establishing standardized operating procedures and adding control steps at appropriate points in the process workflow. Furthermore, businesses should obtain a professional liability insurance that protects companies and individuals against claims made by clients for inadequate work or negligent actions. **Intellectual Property:** To discourage competitors from stealing your innovation, consider investing in copyrights, trademarks and patents. Very small businesses should assess whether the costs of potential litigation (including opportunity costs) justify the expense of IP protection. **Work Safety:** To protect your employees and avoid falling foul of Health and Safety legislation, entrepreneurs should formulate contingency plans for emergencies such as fires and explosions.
 Financial | -	Customers can refuse to pay your invoices (credit risk).-	The cost of your raw materials or suppliers could rise suddenly.-	Customers may switch to a competing product and not buy your product or service any more.-	A strengthening local currency can reduce the net profits from your foreign customers, or a weak currency can increase the cost of running your foreign operations (exchange rate risk).-	A spike in interest rates could raise the cost of your working capital (interest rate risk).-	A plunge in the value of stocks or real estate you pledged as collateral could cause your bank to cut your credit lines (asset price risk).-	A slowing economy could reduce the demand for your firm’s product or service.
 
-
-### 2.4.1 External Risks
-
-### 2.4.2 Internal Risks
-
-## 2.5 Development
+##2.5 Development
 
 ### 2.5.1 Tools
 
