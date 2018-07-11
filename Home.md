@@ -487,8 +487,9 @@ on the outcome of the stage.
 3. E-mail: Mail can share documents and share large files.
 
 # 6.0 User Manual
-## 6.1 Software overview
+## 6.1 Software Overview
 1. Summary
+
 A convenient travel software, pay more attention to personal customization. To solve problems that people can't remember everything in travel, everyone can use their travel diary. APP involves common travel information and supports caching, which can solve the problem of network error and signal difference. APP supports chat functions to help users find travellers.
 2. Functions PICTURRRRE-WATER
 -	My Diary: Make your own diary, share it or share it with others.
