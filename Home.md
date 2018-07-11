@@ -392,6 +392,7 @@ Chris wants to advertise a tour. Chris navigates to the Me tab, and uses the upl
 
 ## 4.3 User Scenario
 1. Cindy
+
 Cindy is a 21 year old backpacker who has just graduated from college and wants to see the world before starting full time work at an engineering firm. She also hasn’t travelled much before, and is setting out on a long around the world trip, and is afraid that by the end she may not remember where she went at the start, as she is quite forgetful. As Cindy is travelling for an extended period of time, there are also parts of her trip when she will be travelling alone, and she is feeling rather apprehensive about this aspect of her trip. Since Cindy has just graduated from college, she hasn’t had much time to research much about each of the places she is planning to travel to, and needs an easy way to access this information on the go.
 
 Cindy is an avid user of social media, and loves to update her friends and family on what she is doing all the time. She also likes to meet new people, especially people from other countries, but often finds it difficult to approach strangers in a hostel setting.
@@ -412,6 +413,7 @@ When Cindy is ready to begin her adventure, she taps the Let’s Travel! button 
 After a few days, Cindy is ready to meet some friends, so she opens the Chat section of the Advenshare app. Using this feature, Cindy finds travellers who have similar interests to her and arranges to meet them the next day. When they meet up, they add each other to their diaries for that day, so that they will always remember each other and will be able to contact each other again to arrange another trip.
 
 2. Chris
+
 Chris was an avid traveller in his youth, and in a desperate bid to cling on to some remnant of his glory days, has become a marketing manager for Contiki Europe. His primary role at Contiki is to increase participation numbers in the tours offered by his company. To do this, he needs to create connections, clearly and honestly communicate the services offered by Contiki and most importantly, stay up to date with what is currently popular with younger travellers so that he can best sell the tours. Chris often struggles to find ways to reach his target market and attract more customers to Contiki. By nature, he and Contiki often struggle to retain their customer base. 
 
 We envision that people working in the tourism industry such as Chris to be our backend premium users, to which we can offer services such as:
@@ -500,7 +502,8 @@ Reminding all the days of the day.
 -	Me: All information about users can be found here.
 -	Information: Basic information, including weather, transportation, accommodation, etc.
 3. Performance: The APP has good usability and reliability, and ensures the security and confidentiality of information.
-## 6.2 Operating Environment: This software can run on the mobile phone of the Android system.
+## 6.2 Operating Environment
+This software can run on the mobile phone of the Android system.
 
 ## 6.3 Usage Method
 ### 6.3.1 Software Installation
