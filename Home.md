@@ -502,7 +502,7 @@ Reminding all the days of the day.
 3. Performance: The APP has good usability and reliability, and ensures the security and confidentiality of information.
 ## 6.2 Operating Environment: This software can run on the mobile phone of the Android system.
 
-## 6.3 Usage method
+## 6.3 Usage Method
 ### 6.3.1 Software Installation
 It can be downloaded through the big Android application market (360 mobile assistant, application treasure, Baidu mobile assistant, millet application market, HUAWEI application market).
 ### 6.3.2 Software Operation
