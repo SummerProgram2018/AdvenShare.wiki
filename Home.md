@@ -149,7 +149,7 @@ Week 3: Code, Testing, Maintenance
 Week 4: Maintenance 
 
 2. SCRUM Process 
-![16](https://user-images.githubusercontent.com/40679362/42608748-d09bb364-85bb-11e8-8524-6e724098fdea.png)
+ ![16](https://user-images.githubusercontent.com/40679362/42608748-d09bb364-85bb-11e8-8524-6e724098fdea.png)
 
 Product backlog:  “To do list” 
 Sprint planning: occuring during the first half an hour of each session in the morning
