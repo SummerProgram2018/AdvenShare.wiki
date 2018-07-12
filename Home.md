@@ -337,34 +337,42 @@ However, as a proof of concept for iteration 1, the deployment is modified accor
 |--|--
 | Responsibilities: Manages Routing amongst key menu items，Displays background | Collaborators:Home，My Diary，Plan，Basic Info，Chat 
 2. Table 3.3.2.2 Home
+
 |  |  |
 |--|--
 | Responsibilities: Displays Feed of traveller information | Collaborators:Device View
 3. Table 3.3.2.3 My Diary
+
 |  |  |
 |--|--
 | Responsibilities: Displays Individual Diary，Allows users to add to Diary | Collaborators: Device View
 4. Table 3.3.2.4 Chat
+
 |  |  |
 |--|--
 | Responsibilities: Hosts Chat room | Collaborators:Device View
 5. Table 3.3.2.5 Basic Info
+
 |  |  |
 |--|--
 | Responsibilities: Access to the basic info tabs | Collaborators:Device View，Tours，Weather，Currency，Me
 6. Table 3.3.2.6 Tours
+
 |  |  |
 |--|--
 | Responsibilities: Display potential tours to travellers，Add tours to list of tours | Collaborators:Basic Info
 7. Table 3.3.2.7 Weather
+
 |  |  |
 |--|--
 | Responsibilities:Display weather | Collaborators: Basic Info
 8. Table 3.3.2.8 Me
+
 |  |  |
 |--|--
 | Responsibilities: Display and Edit Personal details | Collaborators: Basic Info
 9. Table 3.3.2.9 Login
+
 |  |  |
 |--|--
 | Responsibilities: Verify Login Details，Initiate Device View | Collaborators: Device View
