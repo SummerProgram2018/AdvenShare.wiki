@@ -237,16 +237,8 @@ In order to best demonstrate the features of our product to investors as quickly
 ## 2.3 Initial Planning
 |  |  |  |
 |--|--|--|
-|  | **STRENGTHS**
-1. Unique functions 2. Innovativeness 3. Convenient 4. Our team has a clear division of labor and everyone has their own areas of expertise. | **WEAKNESSES** 
-1. Some complex functions can not be achieved in the short term. 2. Little experience in team management. 3. Without fame, it needs a lot of publicity.|
-|**OPPORTUNITIES** 
-1. The economy is prosperous and the market is wide. 2. At present, some functions are not involved in the travel software industry, and are attractive to potential customers. 3. People's quality of life is improving, and high quality travel service is needed urgently to meet their needs. 4. National support for Tourism.	| **OPPORTUNITY-STRENGTHSTRATEGIES** 
- 1. Increase publicity. 2. Conducting questionnaires to meet the needs of more people. 3. Pursue higher quality. 4. Make clear the division of labor and improve the efficiency. 5. Pay attention to the national support policy.	| **OPPORTUNITY-WEAKNESSES STRATEGIES** 
-1. When implementing the functions of each module, ask other team members' opinions to improve efficiency and quality. 2. Develop team system to improve team work efficiency and quality. 3. Improve publicity. | **THREATS** 
-1. At present, there are a large number of travel APP on the market, and the market competition is fierce. 2. Some people may have this innovative idea and finish it earlier than we did.	| **THREAT-STRENGTH STRATEGIES** 
-1. We should enhance publicity efforts and focus on publicizing unique functions and advantages. 2. In the early stage, we conducted questionnaires and entered the market in advance. | **THREAT- WEAKNESSES STRATEGIES** 
-1. Improving the efficiency of software production. 2. Always pay attention to the market situation and maintain the sense of industry.
+|  | **STRENGTHS** 1. Unique functions 2. Innovativeness 3. Convenient 4. Our team has a clear division of labor and everyone has their own areas of expertise. | **WEAKNESSES**  1. Some complex functions can not be achieved in the short term. 2. Little experience in team management. 3. Without fame, it needs a lot of publicity.|
+|**OPPORTUNITIES**  1. The economy is prosperous and the market is wide. 2. At present, some functions are not involved in the travel software industry, and are attractive to potential customers. 3. People's quality of life is improving, and high quality travel service is needed urgently to meet their needs. 4. National support for Tourism.	| **OPPORTUNITY-STRENGTHSTRATEGIES**  1. Increase publicity. 2. Conducting questionnaires to meet the needs of more people. 3. Pursue higher quality. 4. Make clear the division of labor and improve the efficiency. 5. Pay attention to the national support policy.	| **OPPORTUNITY-WEAKNESSES STRATEGIES**  1. When implementing the functions of each module, ask other team members' opinions to improve efficiency and quality. 2. Develop team system to improve team work efficiency and quality. 3. Improve publicity. | **THREATS**  1. At present, there are a large number of travel APP on the market, and the market competition is fierce. 2. Some people may have this innovative idea and finish it earlier than we did.	| **THREAT-STRENGTH STRATEGIES** 1. We should enhance publicity efforts and focus on publicizing unique functions and advantages. 2. In the early stage, we conducted questionnaires and entered the market in advance. | **THREAT- WEAKNESSES STRATEGIES**   1. Improving the efficiency of software production. 2. Always pay attention to the market situation and maintain the sense of industry.
 
 ## 2.4 Risk Management
 
@@ -339,7 +331,59 @@ The deployment for AdvenShare is outlined below.
 However, as a proof of concept for iteration 1, the deployment is modified accordingly. 
 ![20](https://user-images.githubusercontent.com/40679362/42610020-143ca0c8-85c2-11e8-9b8c-319c77c6277a.jpg)
 ### 3.3.2 CRC Cards & Class Diagrams
-HARD TABLES
+1. Table 3.3.2.1 Device View
+|  |  |
+|--|--|
+| Responsibilities:Manages Routing amongst key menu items，Displays background | Collaborators:Home，My Diary，Plan，Basic Info，Chat
+
+
+Name: Home
+Responsibilities:
+Displays Feed of traveller information	Collaborators:
+DeviceView
+
+Name: MyDiary
+Responsibilities:
+Displays Individual Diary
+Allows users to add to Diary	Collaborators:
+DeviceView
+
+Name: Chat
+Responsibilities:
+Hosts Chat room	Collaborators:
+DeviceView
+
+Name: BasicInfo
+Responsibilities:
+Access to the basic info tabs	Collaborators:
+DeviceView
+Tours
+Weather
+Currency
+Me
+
+Name: Tours
+Responsibilities:
+Display potential tours to travellers
+Add tours to list of tours	Collaborators:
+BasicInfo
+
+Name: Weather
+Responsibilities:
+Display weather	Collaborators:
+BasicInfo
+
+Name: Me
+Responsibilities:
+Display and Edit Personal details	Collaborators:
+BasicInfo
+
+Name: Login
+Responsibilities:
+Verify Login Details
+Initiate DeviceView	Collaborators:
+DeviceView
+
 ### 3.3.3 Behavior: Sequence and/or State Diagrams
 A typical use sequence for AdvenShare is outlined below. 
 ![21](https://user-images.githubusercontent.com/40679362/42610022-1638053e-85c2-11e8-811f-3ce41e6df83d.jpg)
