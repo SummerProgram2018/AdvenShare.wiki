@@ -335,7 +335,7 @@ However, as a proof of concept for iteration 1, the deployment is modified accor
 
 |  |  |
 |--|--
-|** Responsibilities:** Manages Routing amongst key menu items，Displays background | **Collaborators:** Home，My Diary，Plan，Basic Info，Chat 
+| **Responsibilities:** Manages Routing amongst key menu items，Displays background | **Collaborators:** Home，My Diary，Plan，Basic Info，Chat 
 2. Table 3.3.2.2 Home
 
 |  |  |
