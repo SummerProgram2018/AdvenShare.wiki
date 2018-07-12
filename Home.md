@@ -301,7 +301,8 @@ For the initial demonstration of implementation the architecture will consist of
 4.	Chat
 5.	Me
 
-The big picture state architecture is fairly simple, as each state is entered upon button push, and there is no restriction between the entering and exiting of each state. A state diagram is shown below: PICTURRRRE-WATER
+The big picture state architecture is fairly simple, as each state is entered upon button push, and there is no restriction between the entering and exiting of each state. A state diagram is shown below: 
+![18](https://user-images.githubusercontent.com/40679362/42609940-a9e738dc-85c1-11e8-88f1-43640f7e4f25.png)
 
 ### 2.5.6 Testing strategy
 We intend to implement a two pronged testing strategy to ensure that our product is of high quality. This includes: 
