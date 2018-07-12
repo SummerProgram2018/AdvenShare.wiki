@@ -98,6 +98,9 @@ Date | Description | Evidence
 27/06/18 | Industry Selection (tourism) and breakdown | ![8](https://user-images.githubusercontent.com/40679362/42608879-80310482-85bc-11e8-92b6-417b143143a1.jpg)
 29/06/18 | Idea selection using the 6 thinking hats strategy (The lucky ones, high quality photo app, travel diary).| ![9](https://user-images.githubusercontent.com/40679362/42608906-af1ce9aa-85bc-11e8-900e-c2d9381abce5.jpg)
 29/06/18 | Travel Diary idea selection and expansion. | ![10](https://user-images.githubusercontent.com/40679362/42608931-cf360e10-85bc-11e8-82ac-5f0a59095097.jpg)
+02/07/18 | Summary and breakdown of the idea of innovation (who, what, when, where, why, how) | ![11](https://user-images.githubusercontent.com/40679362/42608736-c70db108-85bb-11e8-9063-156d7dcdd0e0.jpg)
+02/07/18 | Steps for doing, thinking and acting in relation to the travel diary. User stories breakdown (name, title, age, role, skills, education, motivation, environment, scenarios, concerns, pain points, tasks) | ![12](https://user-images.githubusercontent.com/40679362/42608940-dfc42e74-85bc-11e8-80f6-8177a0a89cc8.jpg) ![13](https://user-images.githubusercontent.com/40679362/42608967-f9fa2a1e-85bc-11e8-9f1d-20c8b53d1799.jpg)
+04/07/18 | Breakdown of team member skills for role allocation | ![14](https://user-images.githubusercontent.com/40679362/42608969-fc2f0fac-85bc-11e8-9aa2-4651d9f1cfb4.jpg)
 
 ## 1.6 Retrospective
 1. Process
