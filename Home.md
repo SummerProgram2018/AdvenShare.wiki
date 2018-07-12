@@ -332,58 +332,42 @@ However, as a proof of concept for iteration 1, the deployment is modified accor
 ![20](https://user-images.githubusercontent.com/40679362/42610020-143ca0c8-85c2-11e8-9b8c-319c77c6277a.jpg)
 ### 3.3.2 CRC Cards & Class Diagrams
 1. Table 3.3.2.1 Device View
+
 |  |  |
-|--|--|
-| Responsibilities:Manages Routing amongst key menu items，Displays background | Collaborators:Home，My Diary，Plan，Basic Info，Chat
-
-
-Name: Home
-Responsibilities:
-Displays Feed of traveller information	Collaborators:
-DeviceView
-
-Name: MyDiary
-Responsibilities:
-Displays Individual Diary
-Allows users to add to Diary	Collaborators:
-DeviceView
-
-Name: Chat
-Responsibilities:
-Hosts Chat room	Collaborators:
-DeviceView
-
-Name: BasicInfo
-Responsibilities:
-Access to the basic info tabs	Collaborators:
-DeviceView
-Tours
-Weather
-Currency
-Me
-
-Name: Tours
-Responsibilities:
-Display potential tours to travellers
-Add tours to list of tours	Collaborators:
-BasicInfo
-
-Name: Weather
-Responsibilities:
-Display weather	Collaborators:
-BasicInfo
-
-Name: Me
-Responsibilities:
-Display and Edit Personal details	Collaborators:
-BasicInfo
-
-Name: Login
-Responsibilities:
-Verify Login Details
-Initiate DeviceView	Collaborators:
-DeviceView
-
+|--|--
+| Responsibilities: Manages Routing amongst key menu items，Displays background | Collaborators:Home，My Diary，Plan，Basic Info，Chat 
+2. Table 3.3.2.2 Home
+|  |  |
+|--|--
+| Responsibilities: Displays Feed of traveller information | Collaborators:Device View
+3. Table 3.3.2.3 My Diary
+|  |  |
+|--|--
+| Responsibilities: Displays Individual Diary，Allows users to add to Diary | Collaborators: Device View
+4. Table 3.3.2.4 Chat
+|  |  |
+|--|--
+| Responsibilities: Hosts Chat room | Collaborators:Device View
+5. Table 3.3.2.5 Basic Info
+|  |  |
+|--|--
+| Responsibilities: Access to the basic info tabs | Collaborators:Device View，Tours，Weather，Currency，Me
+6. Table 3.3.2.6 Tours
+|  |  |
+|--|--
+| Responsibilities: Display potential tours to travellers，Add tours to list of tours | Collaborators:Basic Info
+7. Table 3.3.2.7 Weather
+|  |  |
+|--|--
+| Responsibilities:Display weather | Collaborators: Basic Info
+8. Table 3.3.2.8 Me
+|  |  |
+|--|--
+| Responsibilities: Display and Edit Personal details | Collaborators: Basic Info
+9. Table 3.3.2.9 Login
+|  |  |
+|--|--
+| Responsibilities: Verify Login Details，Initiate Device View | Collaborators: Device View
 ### 3.3.3 Behavior: Sequence and/or State Diagrams
 A typical use sequence for AdvenShare is outlined below. 
 ![21](https://user-images.githubusercontent.com/40679362/42610022-1638053e-85c2-11e8-811f-3ce41e6df83d.jpg)
