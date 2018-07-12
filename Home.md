@@ -329,19 +329,26 @@ The core functionality to be completed in the first iteration consists of:
 ### 3.3.1 Deployment Diagrams
 The deployment for AdvenShare is outlined below. 
 ![19](https://user-images.githubusercontent.com/40679362/42610019-1296279e-85c2-11e8-9f15-ea38f0aec83e.jpg)
-However, as a proof of concept for iteration 1, the deployment is modified accordingly. PICTURRRRE-WATER
+However, as a proof of concept for iteration 1, the deployment is modified accordingly. 
+![20](https://user-images.githubusercontent.com/40679362/42610020-143ca0c8-85c2-11e8-9b8c-319c77c6277a.jpg)
 ### 3.3.2 CRC Cards & Class Diagrams
 HARD TABLES
 ### 3.3.3 Behavior: Sequence and/or State Diagrams
 A typical use sequence for AdvenShare is outlined below. 
-![20](https://user-images.githubusercontent.com/40679362/42610020-143ca0c8-85c2-11e8-9b8c-319c77c6277a.jpg)
-### 3.3.4 Persistence 
 ![21](https://user-images.githubusercontent.com/40679362/42610022-1638053e-85c2-11e8-811f-3ce41e6df83d.jpg)
+### 3.3.4 Persistence 
+![22](https://user-images.githubusercontent.com/40679362/42610025-182068b4-85c2-11e8-8392-e455435f2c73.jpg)
 ### 3.3.5 Security
 In the first iteration, security is not a primary concern. In the second iteration, where users can view other profiles, a privacy setting for profiles will be made available and passwords won’t be stored in plain text.
 
 ### 3.3.6 Wire Frames
-PICTURRRRE-WATER
+![23](https://user-images.githubusercontent.com/40679362/42610030-1b700ee8-85c2-11e8-8a8b-0d2225d92b4c.png) 
+![24](https://user-images.githubusercontent.com/40679362/42610036-22ae7744-85c2-11e8-8497-5aafc476994e.png)
+![25](https://user-images.githubusercontent.com/40679362/42610041-25af3636-85c2-11e8-8525-2ee247c4ece7.png)
+![26](https://user-images.githubusercontent.com/40679362/42610044-28b25e62-85c2-11e8-8fea-59804786a088.png)
+![27](https://user-images.githubusercontent.com/40679362/42610047-2a351ac2-85c2-11e8-9f7d-86beaf6fdb76.png)
+![28](https://user-images.githubusercontent.com/40679362/42610049-2bd0ce80-85c2-11e8-8190-487bd0f262e4.png)
+![29](https://user-images.githubusercontent.com/40679362/42610053-2ea5988e-85c2-11e8-8ef9-be0558126044.png)
 # 4.0 Software Requirements Spec
 
 ## 4.1 Introduction
