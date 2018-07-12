@@ -93,7 +93,12 @@ https://trello.com/b/xyeUdv1l/advenshare
 ## 1.5 Meeting Summaries
 Date | Description | Evidence
 ---- | ---------- |------------
-26/06/18 | Team member description and ice breaking | PICTURRRRE-WATER
+26/06/18 | Team member description and ice breaking | ![1](https://user-images.githubusercontent.com/40679362/42608716-b982bf60-85bb-11e8-8bee-bf60893a1299.jpg)
+![2](https://user-images.githubusercontent.com/40679362/42608895-9bb48fbc-85bc-11e8-8cd0-ba6c1e3d471f.jpg)
+![3](https://user-images.githubusercontent.com/40679362/42608719-bbc6ab7e-85bb-11e8-9242-e4c343fb4238.jpg)
+![4](https://user-images.githubusercontent.com/40679362/42608722-bcd028ce-85bb-11e8-8f87-33135fbee762.jpg)
+![5](https://user-images.githubusercontent.com/40679362/42608725-be0b2dc4-85bb-11e8-8d91-07069327be42.jpg)
+![6](https://user-images.githubusercontent.com/40679362/42608726-c014f38e-85bb-11e8-94a1-e84703e8d6e3.jpg)
 26/06/18 | Team formulation and name creation (Wolf pack: stay hungry) | PICTURRRRE-WATER
 27/06/18 | Industry Selection (tourism) and breakdown | PICTURRRRE-WATER
 29/06/18 | Idea selection using the 6 thinking hats strategy (The lucky ones, high quality photo app, travel diary).| PICTURRRRE-WATER
