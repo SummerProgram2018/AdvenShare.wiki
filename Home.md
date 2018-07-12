@@ -466,10 +466,24 @@ We can also use our talents to have a positive impact on the local communities b
 In order to run our application, the user needs to ensure they have an Android phone, running android 6.0 or higher with enough memory to install the application. On our side, we also need to ensure that we have a constant IP address and a fixed server infrastructure for full scale development and roll out.
 
 ## 4.5 User Interface Prototype
-1. Logo PICTURRRRE-WATER
-2. Icons PICTURRRRE-WATER
-3. Design for pages (pop up, login/sign up /basic home, my info) PICTURRRRE-WATER
-4. Design for Chat option (Chats, calls, status, discover page)  PICTURRRRE-WATER
+1. Logo 
+![30](https://user-images.githubusercontent.com/40679362/42610168-d90f12dc-85c2-11e8-932c-d03d9b0f2b7c.jpg)
+2. Icons 
+![31](https://user-images.githubusercontent.com/40679362/42610171-da98f9ba-85c2-11e8-92b3-a3554ec03487.png)
+![32](https://user-images.githubusercontent.com/40679362/42610172-dcb9eca4-85c2-11e8-8429-7927f0478085.png)
+![33](https://user-images.githubusercontent.com/40679362/42610175-dec547f0-85c2-11e8-89b7-95c18c006125.png)
+![34](https://user-images.githubusercontent.com/40679362/42610177-e03d1e32-85c2-11e8-8ba5-970804bb2835.png)
+![35](https://user-images.githubusercontent.com/40679362/42610181-e2e1c142-85c2-11e8-9ca5-e5d944c0f2f4.png)
+3. Design for pages (pop up, login/sign up /basic home, my info) 
+![36](https://user-images.githubusercontent.com/40679362/42610182-e5d0ab3e-85c2-11e8-8671-58dbcf05fd61.png)
+![37](https://user-images.githubusercontent.com/40679362/42610186-e8d334b4-85c2-11e8-865f-c15dd1a61879.png)
+![38](https://user-images.githubusercontent.com/40679362/42610189-ebd94eaa-85c2-11e8-829a-57fe221be805.jpg)
+![39](https://user-images.githubusercontent.com/40679362/42610197-f243fb64-85c2-11e8-80bc-204b8b5379ca.jpg)
+4. Design for Chat option (Chats, calls, status, discover page)  
+![40](https://user-images.githubusercontent.com/40679362/42610198-f2cdccea-85c2-11e8-87a5-bd28f884d100.png)
+![41](https://user-images.githubusercontent.com/40679362/42610199-f33f635a-85c2-11e8-85b8-f0622dc5603b.png)
+![42](https://user-images.githubusercontent.com/40679362/42610200-f3aec9c0-85c2-11e8-9919-e7885e92562c.png)
+![43](https://user-images.githubusercontent.com/40679362/42610201-f424ed4e-85c2-11e8-981e-5acf6767c364.png)
 # 5.0 Team
 
 ## 5.1 Team Members & Roles
@@ -510,14 +524,26 @@ on the outcome of the stage.
 1. Summary
 
 A convenient travel software, pay more attention to personal customization. To solve problems that people can't remember everything in travel, everyone can use their travel diary. APP involves common travel information and supports caching, which can solve the problem of network error and signal difference. APP supports chat functions to help users find travellers.
-2. Functions PICTURRRRE-WATER
--	My Diary: Make your own diary, share it or share it with others.
+2. Functions 
+-	My Diary: Make your own diary, share it or share it with others.   
+![44](https://user-images.githubusercontent.com/40679362/42610202-f4a3bd36-85c2-11e8-8563-6ebb513903ad.png)
+
 -	Plan: Make plans, and you can refer to other people's plans to improve your plans.
-Reminding all the days of the day.
--	Chat: People who have similar hobbies and common routes should form a discussion group and make new friends.
--	Discover: You can share interesting or beautiful scenes in travel, and show them in video, photos and text. Friends can be commended, commented, or shared.
--	Me: All information about users can be found here.
--	Information: Basic information, including weather, transportation, accommodation, etc.
+Reminding all the days of the day.   
+![45](https://user-images.githubusercontent.com/40679362/42610203-f518257c-85c2-11e8-8cee-d3aacfa0dcdf.png)
+
+-	Chat: People who have similar hobbies and common routes should form a discussion group and make new friends.   
+![46](https://user-images.githubusercontent.com/40679362/42610204-f5876b30-85c2-11e8-93b9-ee9c0272ba7d.png)
+
+-	Discover: You can share interesting or beautiful scenes in travel, and show them in video, photos and text. Friends can be commended, commented, or shared.   
+![47](https://user-images.githubusercontent.com/40679362/42610205-f5f87f96-85c2-11e8-8420-fff198a1e2ab.png)
+
+-	Me: All information about users can be found here.   
+![48](https://user-images.githubusercontent.com/40679362/42610206-f678be2c-85c2-11e8-9fe0-c4d39af9c73f.jpg)
+
+-	Information: Basic information, including weather, transportation, accommodation, etc.   
+![49](https://user-images.githubusercontent.com/40679362/42610207-f6e88b58-85c2-11e8-97db-925c52938514.png)
+
 3. Performance: The APP has good usability and reliability, and ensures the security and confidentiality of information.
 ## 6.2 Operating Environment
 This software can run on the mobile phone of the Android system.
