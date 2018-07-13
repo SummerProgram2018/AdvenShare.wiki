@@ -409,16 +409,6 @@ In Scope | Out of Scope
 -------- | ------------
 Loading pages; Icon for chat; Icon for plan; Itinerary plan; About me page;Storage of multiple diaries; Basic info: weather, currency, tours, accommodation -> creating a method for uploading data | Security, Privacy, Options to sign up or log in, Duplex communication, Chatting with other users, Allow travellers to share a car for mutual sightseeing,	Automatically create personal story, Souvenir ideas
 
-### 4.1.3 Glossary
-
-Key Term | Description
--------- | -----------
-APP | 
-Moss | 
-Contiki | 
-Influencer | 
-### 4.1.4 Overview
-
 ## 4.2 User Cases
 
 ### 4.2.1 Actor and stakeholder table
